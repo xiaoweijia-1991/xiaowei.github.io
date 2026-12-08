@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf4f4"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#95d5b2"/><stop offset="1" stop-color="#52b788"/></linearGradient>
+  </defs>
+  <rect width="360" height="330" fill="url(#bg)"/>
+  <!-- drone -->
+  <g transform="translate(150,30)">
+    <rect x="16" y="14" width="28" height="12" rx="4" fill="#1f3b57"/>
+    <line x1="0" y1="10" x2="60" y2="10" stroke="#1f3b57" stroke-width="3"/>
+    <ellipse cx="2" cy="7" rx="12" ry="2.5" fill="#8fb3d1"/><ellipse cx="58" cy="7" rx="12" ry="2.5" fill="#8fb3d1"/>
+    <line x1="2" y1="7" x2="2" y2="12" stroke="#1f3b57" stroke-width="2"/><line x1="58" y1="7" x2="58" y2="12" stroke="#1f3b57" stroke-width="2"/>
+    <circle cx="30" cy="30" r="4" fill="#e76f51"/>
+  </g>
+  <!-- view rays -->
+  <path d="M180,64 L64,190 L300,190 Z" fill="#f4a261" opacity="0.12"/>
+  <g stroke="#f4a261" stroke-width="1.4" stroke-dasharray="4,3"><line x1="180" y1="64" x2="64" y2="190"/><line x1="180" y1="64" x2="300" y2="190"/></g>
+  <!-- multi-angle cameras -->
+  <g fill="#1f3b57"><circle cx="54" cy="84" r="5"/><circle cx="306" cy="84" r="5"/></g>
+  <g stroke="#8fb3d1" stroke-width="1.2" stroke-dasharray="3,3"><line x1="54" y1="84" x2="140" y2="180"/><line x1="306" y1="84" x2="220" y2="180"/></g>
+  <!-- terrain grid (perspective) -->
+  <path d="M20,240 L100,190 L340,190 L300,240 Z" fill="url(#g)" opacity="0.55"/>
+  <g stroke="#2d6a4f" stroke-width="0.7" opacity="0.6">
+    <line x1="68" y1="210" x2="324" y2="210"/><line x1="44" y1="225" x2="312" y2="225"/>
+    <line x1="148" y1="190" x2="92" y2="240"/><line x1="196" y1="190" x2="164" y2="240"/><line x1="244" y1="190" x2="232" y2="240"/><line x1="292" y1="190" x2="300" y2="240"/>
+  </g>
+  <!-- point-cloud plants/trees -->
+  <g fill="#2d6a4f">
+    <circle cx="120" cy="196" r="2"/><circle cx="116" cy="190" r="2"/><circle cx="124" cy="188" r="2"/><circle cx="120" cy="182" r="2"/><circle cx="113" cy="184" r="1.6"/><circle cx="127" cy="194" r="1.6"/>
+    <circle cx="180" cy="200" r="2"/><circle cx="175" cy="192" r="2"/><circle cx="185" cy="191" r="2"/><circle cx="180" cy="184" r="2"/><circle cx="172" cy="185" r="1.6"/><circle cx="188" cy="183" r="1.6"/><circle cx="180" cy="176" r="1.6"/>
+    <circle cx="244" cy="198" r="2"/><circle cx="239" cy="190" r="2"/><circle cx="249" cy="190" r="2"/><circle cx="244" cy="182" r="2"/><circle cx="236" cy="183" r="1.6"/><circle cx="252" cy="196" r="1.6"/>
+  </g>
+  <g fill="#40916c">
+    <circle cx="90" cy="222" r="2"/><circle cx="86" cy="215" r="2"/><circle cx="94" cy="214" r="2"/><circle cx="90" cy="208" r="1.6"/>
+    <circle cx="150" cy="226" r="2"/><circle cx="145" cy="218" r="2"/><circle cx="155" cy="218" r="2"/><circle cx="150" cy="210" r="1.6"/>
+    <circle cx="214" cy="226" r="2"/><circle cx="209" cy="218" r="2"/><circle cx="219" cy="218" r="2"/><circle cx="214" cy="210" r="1.6"/>
+    <circle cx="276" cy="224" r="2"/><circle cx="271" cy="216" r="2"/><circle cx="281" cy="216" r="2"/><circle cx="276" cy="208" r="1.6"/>
+  </g>
+  <!-- 3D cube indicator -->
+  <g transform="translate(304,18)">
+    <path d="M0,10 L18,0 L36,10 L18,20z" fill="#8ecae6"/><path d="M0,10 L18,20 L18,42 L0,32z" fill="#4a90d9"/><path d="M36,10 L18,20 L18,42 L36,32z" fill="#2c6aa6"/>
+  </g>
+  <text x="180" y="276" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f3b57">3D Reconstruction from UAV &amp; Aerial Data</text>
+  <text x="180" y="296" text-anchor="middle" font-size="11" fill="#555">point clouds · canopy &amp; crop structure</text>
+  <text x="180" y="314" text-anchor="middle" font-size="11" fill="#2a9d8f">repeated surveys → ecosystem change</text>
+</svg>

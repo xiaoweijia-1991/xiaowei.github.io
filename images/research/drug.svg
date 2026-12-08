@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="C" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#8a9bb0"/><stop offset="1" stop-color="#2f3e4e"/></radialGradient>
+    <radialGradient id="O" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#ff9b8a"/><stop offset="1" stop-color="#c0392b"/></radialGradient>
+    <radialGradient id="N" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#9cc4ff"/><stop offset="1" stop-color="#2463b5"/></radialGradient>
+    <radialGradient id="H" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d1da"/></radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf3ec"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  </defs>
+  <rect width="360" height="330" fill="url(#bg)"/>
+  <!-- protein pocket (ribbons) -->
+  <path d="M20,250 C40,170 20,110 70,70 C110,40 150,70 140,110" fill="none" stroke="#f4a261" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+  <path d="M340,250 C320,180 345,120 300,80 C260,46 220,70 228,110" fill="none" stroke="#e9c46a" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+  <path d="M40,268 C100,300 260,300 320,268" fill="none" stroke="#e76f51" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+  <path d="M30,250 q10,-10 20,0 t20,0 t20,0" fill="none" stroke="#fff" stroke-width="2" opacity="0.6"/>
+  <!-- bonds -->
+  <g stroke="#555" stroke-width="5" stroke-linecap="round">
+    <line x1="150" y1="150" x2="190" y2="130"/><line x1="190" y1="130" x2="228" y2="152"/>
+    <line x1="228" y1="152" x2="228" y2="196"/><line x1="228" y1="196" x2="190" y2="218"/>
+    <line x1="190" y1="218" x2="150" y2="196"/><line x1="150" y1="196" x2="150" y2="150"/>
+    <line x1="190" y1="130" x2="190" y2="92"/><line x1="228" y1="152" x2="264" y2="134"/>
+    <line x1="150" y1="196" x2="114" y2="214"/><line x1="190" y1="218" x2="190" y2="252"/>
+    <line x1="150" y1="150" x2="116" y2="132"/>
+  </g>
+  <g stroke="#555" stroke-width="3"><line x1="158" y1="156" x2="158" y2="190"/><line x1="220" y1="158" x2="220" y2="190"/></g>
+  <!-- atoms -->
+  <circle cx="150" cy="150" r="15" fill="url(#C)"/><circle cx="190" cy="130" r="15" fill="url(#C)"/>
+  <circle cx="228" cy="152" r="15" fill="url(#C)"/><circle cx="228" cy="196" r="15" fill="url(#N)"/>
+  <circle cx="190" cy="218" r="15" fill="url(#C)"/><circle cx="150" cy="196" r="15" fill="url(#C)"/>
+  <circle cx="190" cy="90" r="13" fill="url(#O)"/><circle cx="266" cy="132" r="13" fill="url(#N)"/>
+  <circle cx="112" cy="216" r="13" fill="url(#O)"/><circle cx="190" cy="254" r="9" fill="url(#H)"/>
+  <circle cx="114" cy="130" r="9" fill="url(#H)"/>
+  <!-- 3D axes -->
+  <g transform="translate(300,300)" stroke="#1f3b57" stroke-width="1.5">
+    <line x1="0" y1="0" x2="28" y2="0"/><line x1="0" y1="0" x2="0" y2="-28"/><line x1="0" y1="0" x2="-16" y2="14"/>
+  </g>
+  <g font-size="9" fill="#1f3b57"><text x="331" y="303">x</text><text x="297" y="268">y</text><text x="278" y="320">z</text></g>
+  <!-- labels -->
+  <rect x="96" y="14" width="168" height="26" rx="13" fill="#1f3b57"/>
+  <text x="180" y="31" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">3D Molecule–Protein Modeling</text>
+  <text x="180" y="318" text-anchor="middle" font-size="11" fill="#1f3b57">binding · property · epitope prediction</text>
+</svg>

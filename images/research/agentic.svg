@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f3b57"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#e76f51"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f0fb"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  </defs>
+  <rect width="360" height="330" fill="url(#bg)"/>
+  <!-- query bubble -->
+  <rect x="20" y="20" width="200" height="44" rx="12" fill="#fff" stroke="#7b61c4" stroke-width="2"/>
+  <path d="M40,64 L36,76 L52,64z" fill="#fff" stroke="#7b61c4" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="38" y="62" width="16" height="4" fill="#fff"/>
+  <text x="120" y="39" text-anchor="middle" font-size="11" fill="#1f3b57">"Predict stream temperature</text>
+  <text x="120" y="54" text-anchor="middle" font-size="11" fill="#1f3b57">in ungauged basins"</text>
+  <!-- planner -->
+  <g transform="translate(144,92)">
+    <rect width="72" height="40" rx="10" fill="#7b61c4"/>
+    <text x="36" y="18" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">Planner</text>
+    <text x="36" y="32" text-anchor="middle" font-size="9" fill="#e6defa">LLM agent</text>
+  </g>
+  <path d="M150,66 L170,90" stroke="#1f3b57" stroke-width="1.6" marker-end="url(#a)"/>
+  <!-- workflow graph -->
+  <g font-size="10" text-anchor="middle" fill="#fff">
+    <g transform="translate(36,170)"><rect width="76" height="34" rx="8" fill="#2a9d8f"/><text x="38" y="21">Data agent</text></g>
+    <g transform="translate(142,170)"><rect width="76" height="34" rx="8" fill="#2a9d8f"/><text x="38" y="21">Model agent</text></g>
+    <g transform="translate(248,170)"><rect width="76" height="34" rx="8" fill="#2a9d8f"/><text x="38" y="21">Eval agent</text></g>
+    <g transform="translate(142,234)"><rect width="76" height="34" rx="8" fill="#1f3b57"/><text x="38" y="21">Result</text></g>
+  </g>
+  <g stroke="#1f3b57" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <path d="M160,134 C130,150 90,150 76,166"/>
+    <line x1="180" y1="134" x2="180" y2="166"/>
+    <path d="M200,134 C230,150 270,150 284,166"/>
+    <line x1="114" y1="187" x2="138" y2="187"/>
+    <line x1="220" y1="187" x2="244" y2="187"/>
+    <path d="M286,206 C286,236 250,251 222,251"/>
+  </g>
+  <!-- human -->
+  <g transform="translate(300,40)">
+    <circle cx="16" cy="12" r="10" fill="#e76f51"/>
+    <path d="M0,46 C0,28 32,28 32,46z" fill="#e76f51"/>
+    <text x="16" y="62" text-anchor="middle" font-size="10" font-weight="bold" fill="#e76f51">Scientist</text>
+  </g>
+  <!-- human feedback loops -->
+  <path d="M316,108 L292,168" stroke="#e76f51" stroke-width="1.8" stroke-dasharray="5,3" fill="none" marker-end="url(#o)"/>
+  <path d="M136,256 C40,270 14,230 14,140 C14,100 60,84 296,70" stroke="#e76f51" stroke-width="1.8" stroke-dasharray="5,3" fill="none" marker-end="url(#o)"/>
+  <text x="180" y="296" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f3b57">Query → Multi-Agent Workflow</text>
+  <text x="180" y="314" text-anchor="middle" font-size="11" fill="#e76f51">with human-in-the-loop feedback</text>
+</svg>
