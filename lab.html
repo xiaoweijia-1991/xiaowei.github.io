@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>NOVA Lab | AI for Advancing Science</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,700" rel="stylesheet">
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+  .lab-hero { text-align:center; padding: 4em 1em 2em; }
+  .lab-hero h1 { font-size: 56px; font-weight: 700; letter-spacing: 2px; color:#000; margin-bottom: .2em; }
+  .lab-hero h1 span { color:#2a9d8f; }
+  .lab-tagline { font-style: italic; font-size: 24px; color:#2a9d8f; margin-bottom: 1.2em; }
+  .lab-affil { display:inline-flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.7em; margin: 0 auto 1.6em; padding:.55em 1.4em;
+      border-top: 2px solid #2a9d8f; border-bottom: 2px solid #2a9d8f; color:#1f3b57;
+      font-size: 15px; font-weight:500; letter-spacing: 1.5px; text-transform: uppercase; }
+  .lab-affil .dot { width:6px; height:6px; border-radius:50%; background:#e76f51; display:inline-block; }
+  .lab-affil .rutgers { color:#cc0033; font-weight:700; }
+  .lab-tabs { display:flex; flex-wrap:wrap; justify-content:center; gap:.8em; margin: .5em 0 1em; }
+  .lab-tabs a { padding:.55em 1.5em; border-radius: 999px; border:2px solid #2a9d8f; color:#2a9d8f; font-weight:600; font-size:15px; transition: all .2s; }
+  .lab-tabs a:hover { background:#2a9d8f; color:#fff; text-decoration:none; }
+  .member h5 a { color:#000; } .member h5 a:hover { color:#2a9d8f; }
+  .member .plink { font-size: 13px; color:#2a9d8f; } .member .plink i { font-size: 16px; vertical-align: -2px; margin-right: 3px; }
+  .survey-list { max-width: 980px; margin: 0 auto; }
+  .survey-list h4 { font-size: 18px; color:#2a9d8f; margin: 1.2em 0 .4em; }
+  .survey-list li { font-size: 15px; color:#333; line-height:1.6; margin-bottom:.6em; }
+  .lab-section-title { text-align:center; font-size: 32px; font-weight:700; color:#000; margin: 2.5em 0 .3em; }
+  .lab-section-sub { text-align:center; color:#888; margin-bottom: 2em; }
+  .lab-subhead { font-size: 20px; font-weight:600; color:#2a9d8f; margin: 1.2em 0 1em; text-align:center; letter-spacing:1px; text-transform:uppercase; }
+  .member { text-align:center; margin-bottom: 2.2em; }
+  .avatar { width:96px; height:96px; border-radius:50%; margin: 0 auto .8em; display:flex; align-items:center; justify-content:center;
+      color:#fff; font-size: 30px; font-weight:600; letter-spacing:1px; box-shadow: 0 6px 18px rgba(31,59,87,.18); }
+  .member h5 { font-size: 17px; font-weight:600; color:#000; margin-bottom:.2em; }
+  .member .role { font-size: 14px; color:#666; margin:0; }
+  .member .bio { font-size: 13.5px; color:#555; line-height:1.55; margin:.6em auto 0; max-width: 250px; text-align:left; }
+  .member .now { font-size: 14px; color:#2a9d8f; margin:.2em 0 0; font-weight:500; }
+  .lab-vision { max-width: 860px; margin: 1.8em auto 1.2em; padding: 1.4em 1.8em; background: linear-gradient(135deg,#eef7f6,#f4f0fb);
+      border-left: 5px solid #2a9d8f; border-radius: 6px; text-align:left; }
+  .lab-vision .vlabel { font-size: 13px; font-weight:700; letter-spacing: 2px; text-transform: uppercase; color:#2a9d8f; margin-bottom:.4em; }
+  .lab-vision .vtext { font-size: 18px; font-style: italic; color:#1f3b57; line-height:1.6; margin-bottom: .8em; }
+  .lab-vision .vread { font-size: 15px; font-weight:600; color:#333; margin:0; } .lab-vision .vread a { color:#2a9d8f; }
+  .vlinks a { display:inline-block; margin: 0 .4em .5em 0; padding:.25em .9em; border-radius: 999px; background:#fff; border:1px solid #2a9d8f;
+      color:#1f3b57; font-size: 13.5px; } .vlinks a:hover { background:#2a9d8f; color:#fff; text-decoration:none; }
+  .vlinks a.all { border-style: dashed; color:#2a9d8f; font-weight:600; }
+  .lab-intro { max-width: 820px; margin: 0 auto; color:#333; font-size: 16px; }
+  .research-img { background-size: contain !important; background-repeat: no-repeat; background-position: center; background-color: #f7f9fb; }
+  .blog-entry h3 a { color:#000; } .blog-entry h3 a:hover { color:#2a9d8f; }
+  .more-link { font-weight:600; color:#2a9d8f; }
+  .proj-wrap { padding: 3em 3em 4em; max-width: 1150px; }
+  .proj-crumb { font-size: 14px; margin-bottom: 1em; } .proj-crumb a { color:#2a9d8f; }
+  .proj-wrap h1 { font-size: 34px; font-weight:700; color:#000; margin-bottom: .8em; }
+  .proj-img { width:100%; border-radius: 6px; background:#f7f9fb; }
+  .proj-wrap p, .proj-wrap li { color:#333; font-size: 16px; line-height: 1.7; }
+  .proj-wrap h2 { font-size: 24px; font-weight:600; color:#000; margin: 1.6em 0 .6em; border-bottom: 2px solid #2a9d8f; padding-bottom:.3em; }
+  .proj-wrap h4 { font-size: 18px; color:#2a9d8f; margin: 1.2em 0 .4em; }
+  .paper-link { font-weight:600; color:#2a9d8f; white-space:nowrap; }
+  .pub-list li { font-size: 15px; margin-bottom: .6em; }
+  .pub-note { font-size: 14px; color:#777; }
+  .proj-wrap ol.pub-list li, .proj-wrap ul.pub-list li { font-size: 15px; margin-bottom: .7em; }
+  .course { border-left: 4px solid #2a9d8f; background:#f7f9fb; padding: 1em 1.4em; margin-bottom: 1.2em; border-radius: 4px; }
+  .course h3 { font-size: 20px; font-weight:600; color:#000; margin-bottom:.2em; }
+  .course-sub { color:#666; font-size:15px !important; margin-bottom:.6em; }
+  .term { display:inline-block; padding:.2em .8em; margin: 0 .4em .4em 0; border-radius: 999px; background:#e3eef2; color:#1f3b57; font-size: 14px; }
+  .term-link { background:#2a9d8f; color:#fff !important; font-weight:600; } .term-link:hover { background:#1f3b57; }
+  .proj-pager { display:flex; justify-content:space-between; margin-top: 3em; font-weight:600; }
+  .proj-pager a { color:#2a9d8f; }
+</style>
+  </head>
+  <body>
+	<!-- Generated by tools/build_lab.py; edit the script and re-run instead of editing by hand. -->
+	<div id="colorlib-page">
+		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle"><i></i></a>
+		<aside id="colorlib-aside" role="complementary" class="js-fullheight text-center">
+			<h1 id="colorlib-logo"><a href="index.html">Xiaowei Jia<span>.</span></a></h1>
+			<nav id="colorlib-main-menu" role="navigation">
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li class="colorlib-active"><a href="lab.html">NOVA Lab</a></li>
+					<li><a href="publications.html">Publications</a></li>
+					<li><a href="hire.html">Prospective Students</a></li>
+					<li><a href="teaching.html">Teaching</a></li>
+					<li><a href="CV_XiaoweiJia_2026.pdf">CV</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+			<div class="colorlib-footer">
+				<p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <a href="https://colorlib.com" target="_blank">Colorlib</a></p>
+			</div>
+		</aside>
+		<div id="colorlib-main">
+			<section class="ftco-section">
+			<div class="container">
+				<div class="lab-hero">
+					<h1>NOVA Lab<span>.</span></h1>
+					<p class="lab-tagline">AI for Advancing Science</p>
+					<div class="lab-affil"><span>Department of Computer Science</span><span class="dot"></span><span class="rutgers">Rutgers University</span><span class="dot"></span><span>New Brunswick</span></div>
+					<p class="lab-intro">The NOVA Lab at Rutgers University, led by <a href="index.html">Prof. Xiaowei Jia</a>, develops machine learning and AI methods that accelerate scientific discovery. We integrate scientific knowledge with data, build multimodal generative and agentic AI, and create open benchmarks, working closely with domain scientists on problems in water, climate, ecosystems, physics, and medicine.</p>
+					<div class="lab-vision">
+						<div class="vlabel">Our Vision</div>
+						<p class="vtext">We envision AI not merely as a tool for fitting data, but as a scientific partner: one that is grounded in scientific knowledge, learns from every available modality, reasons and acts through agentic workflows, and ultimately helps scientists generate hypotheses, run virtual experiments, and make discoveries that are accurate, trustworthy, and physically meaningful, while supporting better decision making in water resources, climate adaptation, agriculture, and public health.</p>
+						<p class="vread">To learn more about our vision, see our <a href="#surveys">surveys &amp; perspective papers &darr;</a></p>
+					</div>
+					<div class="lab-tabs">
+						<a href="#projects">Research Projects</a>
+						<a href="#members">Lab Members</a>
+						<a href="#surveys">Surveys &amp; Perspectives</a>
+					</div>
+				</div>
+				<h2 class="lab-section-title" id="projects">Research Projects</h2>
+				<p class="lab-section-sub">Click a project to see its overview and related publications</p>
+				<div class="row justify-content-center">
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_kgml.html" class="img img-2 research-img" style="background-image: url(images/research/kgml.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_kgml.html">Knowledge-Guided Machine Learning for Earth and Physical Systems</a></h3>
+							<p class="mb-3">We build ML models that integrate scientific knowledge (physical laws, process-based models, and domain theory) with observations, so that predictions are accurate, physically consistent, and generalizable even with limited data, across water, methane, climate, and turbulence.</p>
+						<p><a href="lab_kgml.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_genai.html" class="img img-2 research-img" style="background-image: url(images/research/genai.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_genai.html">Multimodal Generative AI for Modeling Scientific Systems</a></h3>
+							<p class="mb-3">We develop generative and foundation models that fuse satellite imagery, gridded data, and time series to emulate, forecast, and simulate scientific systems such as terrestrial and aquatic ecosystems.</p>
+						<p><a href="lab_genai.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_agentic.html" class="img img-2 research-img" style="background-image: url(images/research/agentic.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_agentic.html">Agentic Workflows for Scientific Discovery</a></h3>
+							<p class="mb-3">We build LLM-based multi-agent systems that automatically construct, orchestrate, and refine scientific workflows from a researcher's query, with domain scientists in the loop to steer, evaluate, and validate the results.</p>
+						<p><a href="lab_agentic.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_drug.html" class="img img-2 research-img" style="background-image: url(images/research/drug.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_drug.html">AI for Drug Discovery with 3D Molecular Modeling</a></h3>
+							<p class="mb-3">We design geometric and multi-scale deep learning models that capture the 3D structure of molecules and proteins to accelerate drug discovery, from molecular representation and property prediction to epitope discovery.</p>
+						<p><a href="lab_drug.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_recon3d.html" class="img img-2 research-img" style="background-image: url(images/research/recon3d.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_recon3d.html">3D Reconstruction for Monitoring Environmental Ecosystems</a></h3>
+							<p class="mb-3">We reconstruct the 3D structure of crops and landscapes from repeated multi-angle UAV surveys, enabling fine-grained, scalable monitoring of how ecosystems grow and change over time.</p>
+						<p><a href="lab_recon3d.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_bench.html" class="img img-2 research-img" style="background-image: url(images/research/benchmark.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_bench.html">Benchmarks for Scientific ML and Agentic AI</a></h3>
+							<p class="mb-3">We curate large-scale, AI-ready datasets and benchmarks to rigorously evaluate scientific ML and agentic AI, spanning turbulence, methane, water isotopes, carbon, agriculture, solar energy, and multi-agent scientific workflows.</p>
+						<p><a href="lab_bench.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+				</div>
+
+				<h2 class="lab-section-title" id="members">Lab Members</h2>
+				<p class="lab-section-sub">Current students and alumni of the NOVA Lab</p>
+				<h3 class="lab-subhead">Current Members</h3>
+				<div class="row justify-content-center">
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#2a9d8f;">QC</div>
+						<h5><a href="https://www.linkedin.com/in/qi-cheng-b07a45338/?locale=en" target="_blank">Qi Cheng</a></h5>
+						<p class="role">Ph.D. Student, CS (2023 &ndash;)</p>
+						<a class="plink" href="https://www.linkedin.com/in/qi-cheng-b07a45338/?locale=en" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
+						<p class="bio">Builds LLM-based multi-agent systems that automatically generate and orchestrate scientific workflows, with humans in the loop.</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#e76f51;">RD</div>
+						<h5><a href="https://www.linkedin.com/in/rongchao-dong-694b32310/" target="_blank">Rongchao Dong</a></h5>
+						<p class="role">Ph.D. Student, CS (2024 &ndash;)</p>
+						<a class="plink" href="https://www.linkedin.com/in/rongchao-dong-694b32310/" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
+						<p class="bio">Develops foundation models that enhance the spatial and temporal scales of environmental modeling, such as global methane flux prediction.</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#7b61c4;">YF</div>
+						<h5><a href="https://www.linkedin.com/in/yingda-fan-440475188/" target="_blank">Yingda Fan</a></h5>
+						<p class="role">Ph.D. Student, CS (2023 &ndash;)</p>
+						<a class="plink" href="https://www.linkedin.com/in/yingda-fan-440475188/" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
+						<p class="bio">Develops generative AI and graph learning methods to reconstruct and downscale sparse environmental data.</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#4a90d9;">SL</div>
+						<h5><a href="https://www.linkedin.com/in/shiyuan-luo/" target="_blank">Shiyuan Luo</a></h5>
+						<p class="role">Ph.D. Student, CS (2023 &ndash;)</p>
+						<a class="plink" href="https://www.linkedin.com/in/shiyuan-luo/" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
+						<p class="bio">Develops multimodal and agentic AI methods to model and represent scientific systems, with a focus on generalization to unmonitored regions.</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#f4a261;">CQ</div>
+						<h5><a href="https://chonghao-qiu.github.io/" target="_blank">Chonghao Qiu</a></h5>
+						<p class="role">Ph.D. Student, CS (2025 &ndash;)</p>
+						<a class="plink" href="https://chonghao-qiu.github.io/" target="_blank"><i class="ion-ios-globe"></i>Website</a>
+						<p class="bio">Works on 3D reconstruction and monitoring of environmental systems, integrating scientific knowledge into learning.</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#52b788;">YS</div>
+						<h5><a href="https://ymsun99.github.io/" target="_blank">Yiming Sun</a></h5>
+						<p class="role">Ph.D. Student, CE (2023 &ndash;)</p>
+						<a class="plink" href="https://ymsun99.github.io/" target="_blank"><i class="ion-ios-globe"></i>Website</a>
+						<p class="bio">Builds AI-ready benchmarks and adaptive learning methods for modeling environmental ecosystems.</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#1f3b57;">YW</div>
+						<h5><a href="https://www.linkedin.com/in/yue-wan-501a02b9/" target="_blank">Yue Wan</a></h5>
+						<p class="role">Ph.D. Student, CS (2022 &ndash;)</p>
+						<a class="plink" href="https://www.linkedin.com/in/yue-wan-501a02b9/" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
+						<p class="bio">Develops structure-aware deep learning for molecules and immunology to accelerate drug discovery.</p>
+					</div>
+				</div>
+				<h3 class="lab-subhead">Alumni</h3>
+				<div class="row justify-content-center">
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#4a90d9;">SC</div>
+						<h5>Shengyu Chen</h5>
+						<p class="role">Ph.D., 2025</p>
+						<p class="now">Research Scientist, NEC Laboratories America</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#f4a261;">EH</div>
+						<h5>Erhu He</h5>
+						<p class="role">Ph.D., 2026</p>
+						<p class="now">Machine Learning Engineer, Samsung Ads</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#52b788;">NK</div>
+						<h5>Nasrin Kalanat</h5>
+						<p class="role">Ph.D., 2026</p>
+						<p class="now">Applied Scientist, Amazon</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#1f3b57;">YQ</div>
+						<h5>Yue Qin</h5>
+						<p class="role">Ph.D., 2026</p>
+						<p class="now">Research Postdoc, Lawrence Berkeley National Laboratory</p>
+					</div>
+					<div class="col-6 col-md-3 member ftco-animate">
+						<div class="avatar" style="background:#2a9d8f;">RY</div>
+						<h5><a href="https://runlongyu.github.io/" target="_blank">Runlong Yu</a></h5>
+						<p class="role">Postdoc, 2023&ndash;2025</p>
+						<p class="now">Assistant Professor, University of Alabama</p>
+						<a class="plink" href="https://runlongyu.github.io/" target="_blank"><i class="ion-ios-globe"></i>Website</a>
+					</div>
+				</div>
+				<h2 class="lab-section-title" id="surveys">Surveys &amp; Perspectives</h2>
+				<p class="lab-section-sub">Our surveys, vision, and BlueSky papers on AI for science</p>
+				<div class="survey-list">
+				<h4>2026</h4>
+				<ul>
+					<li>R. Ladwig, S. Fatemi, <b>X. Jia</b>, V. Kumar, E. Marchisin, B. J. McAfee, A. Neog, et al. "Ecological Knowledge-Guided Machine Learning: Integrating Limnology and Computer Science to Transform our Understanding of Water Quality." 2026.</li>
+					<li>A. Karpatne, <b>Xiaowei Jia</b>, and Vipin Kumar. "Knowledge-Guided Machine Learning: A Paradigm Shift in AI for Science." In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), vol. 40, no. 46, pp. 39715-39717. 2026.</li>
+					<li>Z. Jin, L. Liu, Q. Yang, <b>X. Jia</b>, S. Tao, Y. Guo, R. Ghosh, S. Wang, Q. Zhu, M. Jung, and K. Guan. Knowledge‐Guided Machine Learning for Global Change Ecology Research. Global Change Biology (GCB), 32(2), p.e70742, 2026.</li>
+					<li>D. Zhang, W. Shi, and <b>X. Jia</b>. "Exploring Scientific Principles and Laws of Artificial Intelligence, World Model, and Artificial General Intelligence (AGI) in Future Intelligence Networking: Paradigms, Architectures, and Innovations." IEEE Communications Surveys &amp; Tutorials, 2026.</li>
+					<li>Yilong Dai, Shengyu Chen, Ziyi Wang, <b>Xiaowei Jia</b>, Yiqun Xie, Vipin Kumar, Runlong Yu. "Learning PDE Solvers with Physics and Data: A Unifying View of Physics-Informed Neural Networks and Neural Operators", The 35th International Joint Conference on Artificial Intelligence (IJCAI), 2026. <a class="paper-link" href="https://arxiv.org/abs/2601.14517" target="_blank">[arXiv]</a></li>
+					<li>Y. Dai, S. Chen, <b>X. Jia</b>, R. Yu. "Flow Learners for PDEs: Toward a Physics-to-Physics Paradigm for Scientific Computing." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD), 2026. <a class="paper-link" href="https://openreview.net/forum?id=iNfpKk4P8j" target="_blank">[Paper]</a></li>
+				</ul>
+				<h4>2025</h4>
+				<ul>
+					<li>R. Yu and <b>X. Jia</b>. "Truth Without Comprehension: A BlueSky Agenda for Steering the Fourth Mathematical Crisis." IEEE International Conference on Data Mining Workshops (ICDMW), pp. 2472-2476, 2025. <a class="paper-link" href="https://arxiv.org/abs/2509.17290" target="_blank">[arXiv]</a></li>
+					<li>R. Yu, S. Luo, R. Ghosh, L. Li, Y. Xie, and <b>X. Jia</b>. "RAG for Geoscience: What We Expect, Gaps and Opportunities." arXiv preprint arXiv:2508.11246, 2025. <a class="paper-link" href="https://arxiv.org/abs/2508.11246" target="_blank">[arXiv]</a></li>
+					<li>R. Yu, S. Chen, Y. Xie, H. Yao, J. Willard, and <b>X. Jia</b>. "Foundation Models for Environmental Science: A Survey of Emerging Frontiers." arXiv preprint arXiv:2504.04280, 2025. <a class="paper-link" href="https://arxiv.org/abs/2504.04280" target="_blank">[arXiv]</a></li>
+					<li>R. Yu, S. Chen, Y. Xie, and <b>X. Jia</b>. "A survey of foundation models for environmental science." In Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD), pp. 39-57. Singapore: Springer Nature Singapore, 2025. <a class="paper-link" href="https://arxiv.org/abs/2503.03142" target="_blank">[arXiv]</a></li>
+					<li>A. Karpatne, A. Deshwal, <b>X. Jia</b>, W. Ding, M. Steinbach, A. Zhang, and V. Kumar. AI-enabled scientific revolution in the age of generative AI: second NSF workshop report. npj Artificial Intelligence, 1(1), pp.18, 2025.</li>
+					<li>R. Yu, Y. Xie, <b>X. Jia</b>. Environmental Computing as a Branch of Science. Communications of the ACM (CACM), 2025. <a class="paper-link" href="https://doi.org/10.1145/3725982" target="_blank">[Paper]</a></li>
+					<li>R. Yu, Y. Xie, <b>X. Jia</b>. "What We Talk About When We Talk About AI for Science." In Proceedings of the 2025 SIAM International Conference on Data Mining (SDM), pp. 439-442, 2025. <a class="paper-link" href="https://doi.org/10.1137/1.9781611978520.47" target="_blank">[Paper]</a></li>
+					<li>J. D. Willard, C. Varadharajan, <b>X. Jia</b>, V. Kumar. Time Series Predictions in Unmonitored Sites: A Survey of Machine Learning Techniques in Water Resources. Environmental Data Science, 2025. <a class="paper-link" href="https://doi.org/10.1017/eds.2024.14" target="_blank">[Paper]</a></li>
+					<li>G. Mai, Y. Xie, <b>X. Jia</b>, N. Lao, J. Rao, Q. Zhu, Z. Liu, Y.-Y. Chiang, and J. Jiao. "Towards the Next Generation of Geospatial Artificial Intelligence." International Journal of Applied Earth Observation and Geoinformation, 136, 2025. <a class="paper-link" href="https://doi.org/10.1016/j.jag.2025.104368" target="_blank">[Paper]</a></li>
+					<li>G. Mai, Y. Xie, <b>X. Jia</b>, N. Lao, J. Rao, Q. Zhu, and Z. Liu. "The evolution of geospatial artificial intelligence." In GeoAI and human geography: the dawn of a new spatial intelligence era, pp. 13-27. Cham: Springer Nature Switzerland, 2025.</li>
+				</ul>
+				<h4>2024</h4>
+				<ul>
+					<li>A. Karpatne, <b>X. Jia</b>, and V. Kumar. "Knowledge-guided Machine Learning: Current Trends and Future Prospects." arXiv preprint arXiv:2403.15989, 2024. <a class="paper-link" href="https://arxiv.org/abs/2403.15989" target="_blank">[arXiv]</a></li>
+				</ul>
+				<h4>2023</h4>
+				<ul>
+					<li>R. Ghosh, H. Yang, A. Khandelwal, E. He, A. Renganathan, S. Sharma, <b>X. Jia</b>, and V. Kumar. "Entity Aware Modelling: A Survey." arXiv preprint arXiv:2302.08406, 2023. <a class="paper-link" href="https://arxiv.org/abs/2302.08406" target="_blank">[arXiv]</a></li>
+					<li>Y. Xie, Z. Wang, G. Mai, Y. Li, <b>X. Jia</b>, S. Gao, and S. Wang. "Geo-Foundation Models: Reality, Gaps and Opportunities." In Proceedings of the 31st ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL), pp. 1-4. 2023. <a class="paper-link" href="https://doi.org/10.1145/3589132.3625616" target="_blank">[Paper]</a></li>
+				</ul>
+				<h4>2022</h4>
+				<ul>
+					<li>J. Willard*, <b>X. Jia</b>*, S. Xu, M. Steinbach, and V. Kumar. Integrating Scientific Knowledge with Machine Learning for Engineering and Environmental Systems. ACM Computing Surveys (CSUR) (*equal contribution), 2022. <a class="paper-link" href="https://doi.org/10.1145/3514228" target="_blank">[Paper]</a></li>
+				</ul>
+				</div>
+			</div>
+			</section>
+		</div>
+	</div>
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="js/main.js"></script>
+  </body>
+</html>

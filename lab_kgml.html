@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Knowledge-Guided Machine Learning for Earth and Physical Systems | NOVA Lab</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,700" rel="stylesheet">
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+  .lab-hero { text-align:center; padding: 4em 1em 2em; }
+  .lab-hero h1 { font-size: 56px; font-weight: 700; letter-spacing: 2px; color:#000; margin-bottom: .2em; }
+  .lab-hero h1 span { color:#2a9d8f; }
+  .lab-tagline { font-style: italic; font-size: 24px; color:#2a9d8f; margin-bottom: 1.2em; }
+  .lab-affil { display:inline-flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.7em; margin: 0 auto 1.6em; padding:.55em 1.4em;
+      border-top: 2px solid #2a9d8f; border-bottom: 2px solid #2a9d8f; color:#1f3b57;
+      font-size: 15px; font-weight:500; letter-spacing: 1.5px; text-transform: uppercase; }
+  .lab-affil .dot { width:6px; height:6px; border-radius:50%; background:#e76f51; display:inline-block; }
+  .lab-affil .rutgers { color:#cc0033; font-weight:700; }
+  .lab-tabs { display:flex; flex-wrap:wrap; justify-content:center; gap:.8em; margin: .5em 0 1em; }
+  .lab-tabs a { padding:.55em 1.5em; border-radius: 999px; border:2px solid #2a9d8f; color:#2a9d8f; font-weight:600; font-size:15px; transition: all .2s; }
+  .lab-tabs a:hover { background:#2a9d8f; color:#fff; text-decoration:none; }
+  .member h5 a { color:#000; } .member h5 a:hover { color:#2a9d8f; }
+  .member .plink { font-size: 13px; color:#2a9d8f; } .member .plink i { font-size: 16px; vertical-align: -2px; margin-right: 3px; }
+  .survey-list { max-width: 980px; margin: 0 auto; }
+  .survey-list h4 { font-size: 18px; color:#2a9d8f; margin: 1.2em 0 .4em; }
+  .survey-list li { font-size: 15px; color:#333; line-height:1.6; margin-bottom:.6em; }
+  .lab-section-title { text-align:center; font-size: 32px; font-weight:700; color:#000; margin: 2.5em 0 .3em; }
+  .lab-section-sub { text-align:center; color:#888; margin-bottom: 2em; }
+  .lab-subhead { font-size: 20px; font-weight:600; color:#2a9d8f; margin: 1.2em 0 1em; text-align:center; letter-spacing:1px; text-transform:uppercase; }
+  .member { text-align:center; margin-bottom: 2.2em; }
+  .avatar { width:96px; height:96px; border-radius:50%; margin: 0 auto .8em; display:flex; align-items:center; justify-content:center;
+      color:#fff; font-size: 30px; font-weight:600; letter-spacing:1px; box-shadow: 0 6px 18px rgba(31,59,87,.18); }
+  .member h5 { font-size: 17px; font-weight:600; color:#000; margin-bottom:.2em; }
+  .member .role { font-size: 14px; color:#666; margin:0; }
+  .member .bio { font-size: 13.5px; color:#555; line-height:1.55; margin:.6em auto 0; max-width: 250px; text-align:left; }
+  .member .now { font-size: 14px; color:#2a9d8f; margin:.2em 0 0; font-weight:500; }
+  .lab-vision { max-width: 860px; margin: 1.8em auto 1.2em; padding: 1.4em 1.8em; background: linear-gradient(135deg,#eef7f6,#f4f0fb);
+      border-left: 5px solid #2a9d8f; border-radius: 6px; text-align:left; }
+  .lab-vision .vlabel { font-size: 13px; font-weight:700; letter-spacing: 2px; text-transform: uppercase; color:#2a9d8f; margin-bottom:.4em; }
+  .lab-vision .vtext { font-size: 18px; font-style: italic; color:#1f3b57; line-height:1.6; margin-bottom: .8em; }
+  .lab-vision .vread { font-size: 15px; font-weight:600; color:#333; margin:0; } .lab-vision .vread a { color:#2a9d8f; }
+  .vlinks a { display:inline-block; margin: 0 .4em .5em 0; padding:.25em .9em; border-radius: 999px; background:#fff; border:1px solid #2a9d8f;
+      color:#1f3b57; font-size: 13.5px; } .vlinks a:hover { background:#2a9d8f; color:#fff; text-decoration:none; }
+  .vlinks a.all { border-style: dashed; color:#2a9d8f; font-weight:600; }
+  .lab-intro { max-width: 820px; margin: 0 auto; color:#333; font-size: 16px; }
+  .research-img { background-size: contain !important; background-repeat: no-repeat; background-position: center; background-color: #f7f9fb; }
+  .blog-entry h3 a { color:#000; } .blog-entry h3 a:hover { color:#2a9d8f; }
+  .more-link { font-weight:600; color:#2a9d8f; }
+  .proj-wrap { padding: 3em 3em 4em; max-width: 1150px; }
+  .proj-crumb { font-size: 14px; margin-bottom: 1em; } .proj-crumb a { color:#2a9d8f; }
+  .proj-wrap h1 { font-size: 34px; font-weight:700; color:#000; margin-bottom: .8em; }
+  .proj-img { width:100%; border-radius: 6px; background:#f7f9fb; }
+  .proj-wrap p, .proj-wrap li { color:#333; font-size: 16px; line-height: 1.7; }
+  .proj-wrap h2 { font-size: 24px; font-weight:600; color:#000; margin: 1.6em 0 .6em; border-bottom: 2px solid #2a9d8f; padding-bottom:.3em; }
+  .proj-wrap h4 { font-size: 18px; color:#2a9d8f; margin: 1.2em 0 .4em; }
+  .paper-link { font-weight:600; color:#2a9d8f; white-space:nowrap; }
+  .pub-list li { font-size: 15px; margin-bottom: .6em; }
+  .pub-note { font-size: 14px; color:#777; }
+  .proj-wrap ol.pub-list li, .proj-wrap ul.pub-list li { font-size: 15px; margin-bottom: .7em; }
+  .course { border-left: 4px solid #2a9d8f; background:#f7f9fb; padding: 1em 1.4em; margin-bottom: 1.2em; border-radius: 4px; }
+  .course h3 { font-size: 20px; font-weight:600; color:#000; margin-bottom:.2em; }
+  .course-sub { color:#666; font-size:15px !important; margin-bottom:.6em; }
+  .term { display:inline-block; padding:.2em .8em; margin: 0 .4em .4em 0; border-radius: 999px; background:#e3eef2; color:#1f3b57; font-size: 14px; }
+  .term-link { background:#2a9d8f; color:#fff !important; font-weight:600; } .term-link:hover { background:#1f3b57; }
+  .proj-pager { display:flex; justify-content:space-between; margin-top: 3em; font-weight:600; }
+  .proj-pager a { color:#2a9d8f; }
+</style>
+  </head>
+  <body>
+	<!-- Generated by tools/build_lab.py; edit the script and re-run instead of editing by hand. -->
+	<div id="colorlib-page">
+		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle"><i></i></a>
+		<aside id="colorlib-aside" role="complementary" class="js-fullheight text-center">
+			<h1 id="colorlib-logo"><a href="index.html">Xiaowei Jia<span>.</span></a></h1>
+			<nav id="colorlib-main-menu" role="navigation">
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li class="colorlib-active"><a href="lab.html">NOVA Lab</a></li>
+					<li><a href="publications.html">Publications</a></li>
+					<li><a href="hire.html">Prospective Students</a></li>
+					<li><a href="teaching.html">Teaching</a></li>
+					<li><a href="CV_XiaoweiJia_2026.pdf">CV</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+			<div class="colorlib-footer">
+				<p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <a href="https://colorlib.com" target="_blank">Colorlib</a></p>
+			</div>
+		</aside>
+		<div id="colorlib-main">
+			<section class="proj-wrap">
+			<div class="proj-crumb"><a href="lab.html">NOVA Lab</a> &rsaquo; Knowledge-Guided Machine Learning for Earth and Physical Systems</div>
+			<h1>Knowledge-Guided Machine Learning for Earth and Physical Systems</h1>
+			<div class="row">
+				<div class="col-md-5 mb-4"><img class="proj-img" src="images/research/kgml.svg" alt="Knowledge-Guided Machine Learning for Earth and Physical Systems"></div>
+				<div class="col-md-7">
+					<p>Purely data-driven models often struggle in scientific applications: observations are sparse and noisy, systems are non-stationary, and predictions must respect physical laws. Process-based models encode decades of scientific understanding but carry structural errors and heavy computational costs. Knowledge-guided machine learning (KGML) brings the two together.</p>
+					<p>Our lab develops KGML methods that embed physical knowledge into model architectures, loss functions, pre-training, and graph structures, and uses process-based simulations to pre-train and regularize deep models. Working closely with hydrologists, ecologists, climate scientists, and fluid dynamicists, we apply these methods to some of the most pressing environmental and physical problems.</p>
+				</div>
+			</div>
+			<h2>Research Directions</h2>
+			<ul>
+				<li><b>Water:</b> stream temperature and streamflow in river networks, lake water quality (dissolved oxygen), nitrogen transport, and rainfall-runoff prediction across basins.</li>
+				<li><b>Methane and carbon:</b> global wetland methane flux prediction and knowledge-guided carbon cycle quantification in agroecosystems and forests.</li>
+				<li><b>Climate:</b> emulating water isotopes in coupled Earth system models and ENSO forecasting.</li>
+				<li><b>Turbulence and PDEs:</b> physics-enhanced neural operators, transformers, and flow-based learners for simulating 3D turbulent flows and other PDE-governed systems, including adapting pretrained video models to changing physical conditions.</li>
+			</ul>
+			<h2>Related Publications</h2>
+			<p style="font-size:14px;color:#777;">Selected papers; see <a href="https://scholar.google.com/citations?user=mIvajOgAAAAJ&hl=en" target="_blank">Google Scholar</a> for the full list.</p>
+			<h4>2026</h4>
+			<ul class="pub-list">
+				<li>Q. Cheng, Y. Fan, <b>X. Jia</b>, Y. Xie, and D Lu. "HydroTFT: A Cross-Basin Attention Model for Multi-Horizon Rainfall–Runoff Prediction." Machine Learning: Earth, 2026.</li>
+				<li>"ISO-UNet: A Climate-State Conditioned Regional Expert Network for Water Isotope Field Regression." <a href="https://scholar.google.com/scholar?q=&quot;ISO-UNet:+A+Climate-State+Conditioned+Regional+Expert+Network+for+Water+Isotope+Field+Regression&quot;" target="_blank">[Google Scholar]</a></li>
+				<li>"FlowRefiner: Flow Matching-based Iterative Refinement for 3D Turbulent Flow Simulation." <a class="paper-link" href="https://arxiv.org/abs/2604.17149" target="_blank">[arXiv]</a></li>
+				<li>"Staying on the Attractor: Supervising Neural Surrogates of 3D Turbulence Where They Leave It." <a class="paper-link" href="https://arxiv.org/abs/2609.32864" target="_blank">[arXiv]</a></li>
+				<li>"Physics-Preserving Latent Compression for Zero-Shot Resolution Transfer in 3D Turbulence." <a class="paper-link" href="https://arxiv.org/abs/2606.21781" target="_blank">[arXiv]</a></li>
+				<li>"PEST: Physics-Enhanced Swin Transformer for 3D Turbulence Simulation." <a class="paper-link" href="https://arxiv.org/abs/2602.10150" target="_blank">[arXiv]</a></li>
+				<li>S. Chen, Peyman Givi, Can Zheng, and <b>Xiaowei Jia</b>. "Physics-enhanced Neural Operator: An Application in Simulating Turbulent Transport." In Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD) V. 1, pp. 104-115. 2026. <a class="paper-link" href="https://arxiv.org/abs/2406.04367" target="_blank">[arXiv]</a></li>
+				<li>R. Dong, Yiming Sun, Shuo Chen, Youmi Oh, Licheng Liu, Yiqun Xie, <b>Xiaowei Jia</b>. "CHAM-net: A Contrastive Hierarchical Adaptive Meta-network for Robust Global Methane Flux Prediction", The 35th International Joint Conference on Artificial Intelligence (IJCAI), 2026. <a class="paper-link" href="https://arxiv.org/abs/2606.00338" target="_blank">[arXiv]</a></li>
+				<li>S. Xu, Z. Wang, R. Li, R. Wang, L. Ma, G.C. Hurtt, <b>X. Jia</b>, Y. Xie. "Knowledge-Guided Learning for Global Carbon Flux Prediction: Integrating High-Level Remote Sensing with Bottom-Up Physical Modeling." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD), 2026. <a class="paper-link" href="https://openreview.net/forum?id=KWtbQI8oaD" target="_blank">[Paper]</a></li>
+				<li>J. Yang, B. Peng, Y. Wang, Z. Ma, Q. Zhao, L. Liu, <b>X. Jia</b>, V. Kumar, M. Pan, M. Jia, X. Li, J. Nieber, Z. Jin, and K. Guan. "Knowledge-guided graph machine learning for spatially distributed prediction of daily discharge and nitrogen export dynamics." Water Research, (2026): 125613, 2026</li>
+				<li>J. Yang, L. Liu, Q. Yang, <b>X. Jia</b>, B. Peng, K. Guan, Z. Jin. Knowledge-guided graph machine learning improves corn yield mapping in the US Midwest. Remote Sensing of Environment (RSE), 335, p.115287, 2026.</li>
+				<li>Z. Jin, L. Liu, Q. Yang, <b>X. Jia</b>, S. Tao, Y. Guo, R. Ghosh, S. Wang, Q. Zhu, M. Jung, and K. Guan. Knowledge‐Guided Machine Learning for Global Change Ecology Research. Global Change Biology (GCB), 32(2), p.e70742, 2026.</li>
+				<li>"PhysDial: Adapting Pretrained Video Models for PDE Simulation under Changing Physical Conditions." <a class="paper-link" href="https://arxiv.org/abs/2611.23498" target="_blank">[arXiv]</a></li>
+				<li>Y. Dai, S. Chen, <b>X. Jia</b>, R. Yu. "Flow Learners for PDEs: Toward a Physics-to-Physics Paradigm for Scientific Computing." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD), 2026. <a class="paper-link" href="https://openreview.net/forum?id=iNfpKk4P8j" target="_blank">[Paper]</a></li>
+				<li>Yilong Dai, Shengyu Chen, Ziyi Wang, <b>Xiaowei Jia</b>, Yiqun Xie, Vipin Kumar, Runlong Yu. "Learning PDE Solvers with Physics and Data: A Unifying View of Physics-Informed Neural Networks and Neural Operators", The 35th International Joint Conference on Artificial Intelligence (IJCAI), 2026. <a class="paper-link" href="https://arxiv.org/abs/2601.14517" target="_blank">[arXiv]</a></li>
+				<li>A. Karpatne, <b>Xiaowei Jia</b>, and Vipin Kumar. "Knowledge-Guided Machine Learning: A Paradigm Shift in AI for Science." In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), vol. 40, no. 46, pp. 39715-39717. 2026.</li>
+				<li>"Big Data for Small Streams: Leveraging a Coarse National Model to Enhance Fine-Resolution Stream Temperature Predictions." <a href="https://scholar.google.com/scholar?q=&quot;Big+Data+for+Small+Streams:+Leveraging+a+Coarse+National+Model+to+Enhance+Fine-Resolution+Stream+Temperature+Predictions&quot;" target="_blank">[Google Scholar]</a></li>
+			</ul>
+			<h4>2025</h4>
+			<ul class="pub-list">
+				<li>Q. Cheng, L. Liu, Y. Zhang, M. Hong, S. Luo, Z. Jin, Y. Xie, <b>X. Jia</b>. "Knowledge Guided Encoder-Decoder Framework: Integrating Multiple Physical Models for Agricultural Ecosystem Modeling." IEEE International Conference on Big Data (IEEE BigData), 2025. <a class="paper-link" href="https://arxiv.org/abs/2505.06266" target="_blank">[arXiv]</a></li>
+				<li>"Emulating Water Isotopes in Coupled Earth System Models." <a href="https://scholar.google.com/scholar?q=&quot;Emulating+Water+Isotopes+in+Coupled+Earth+System+Models&quot;" target="_blank">[Google Scholar]</a></li>
+				<li>"Bridging Spatial Gaps in Crop Yield Mapping to Support Climate-Resilient Agriculture via Knowledge-Guided Graph Neural Networks." <a href="https://scholar.google.com/scholar?q=&quot;Bridging+Spatial+Gaps+in+Crop+Yield+Mapping+to+Support+Climate-Resilient+Agriculture+via+Knowledge-Guided+Graph+Neural+Networks&quot;" target="_blank">[Google Scholar]</a></li>
+				<li>"Knowledge-Guided Graph Machine Learning Enables High-Resolution Nitrogen Transport Modeling in the Upper Mississippi River Basin." <a href="https://scholar.google.com/scholar?q=&quot;Knowledge-Guided+Graph+Machine+Learning+Enables+High-Resolution+Nitrogen+Transport+Modeling+in+the+Upper+Mississippi+River+Basin&quot;" target="_blank">[Google Scholar]</a></li>
+				<li>S. Luo, R. Yu, S. Chen, Y. Fan, Y. Xie, Y. Li, and <b>X. Jia</b>. "Geo-Aware Models for Stream Temperature Prediction across Different Spatial Regions and Scales." In Proceedings of the 33rd ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL), pp. 124-136. 2025. <a class="paper-link" href="https://arxiv.org/abs/2510.09500" target="_blank">[arXiv]</a></li>
+				<li>Y. Fan, R. Yu, J. R. Barclay, A. P. Appling, Y. Sun, Y. Xie, <b>X. Jia</b>. "Multi-Scale Graph Learning for Anti-Sparse Downscaling." In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), vol. 39, no. 27, pp. 27969-27977, 2025. <a class="paper-link" href="https://doi.org/10.1609/aaai.v39i27.35014" target="_blank">[Paper]</a></li>
+				<li>E. He, D. Kutscher, Y. Xie, J. Zwart, Z. Jiang, H. Yao, <b>X. Jia</b>. "Physics-Guided Fair Graph Sampling for Water Temperature Prediction in River Networks." In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), vol. 39, no. 27, pp. 28070-28078, 2025. <a class="paper-link" href="https://doi.org/10.1609/aaai.v39i27.35025" target="_blank">[Paper]</a></li>
+				<li>R. Yu, C. Qiu, R. Ladwig, P. Hanson, Y. Xie, <b>X. Jia</b>. "Physics-Guided Foundation Model for Scientific Discovery: An Application to Aquatic Science." In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), vol. 39, no. 27, pp. 28548-28556, 2025. <a class="paper-link" href="https://doi.org/10.1609/aaai.v39i27.35078" target="_blank">[Paper]</a></li>
+				<li>Y. Sun, R. Yu, R. Bao, Y. Xie, Y. Ye, <b>X. Jia</b>. "Domain-Adaptive Continual Meta-Learning for Modeling Dynamical Systems: An Application in Environmental Ecosystems." In Proceedings of the 2025 SIAM International Conference on Data Mining (SDM), pp. 297-306, 2025. <a class="paper-link" href="https://doi.org/10.1137/1.9781611978520.29" target="_blank">[Paper]</a></li>
+				<li>Y. Wang, H. A. Karimi, <b>X. Jia</b>. Deep Learning Model for ENSO Forecasting Using Multiple-Scale Spatiotemporal Information. IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2025. <a class="paper-link" href="https://doi.org/10.1109/TGRS.2025.3529322" target="_blank">[Paper]</a></li>
+			</ul>
+			<h4>2024</h4>
+			<ul class="pub-list">
+				<li>R. Yu, C. Qiu, R. Ladwig, P. C. Hanson, Y. Xie, Y. Li, <b>X. Jia</b>. "Adaptive Process-Guided Learning: An Application in Predicting Lake DO Concentrations." IEEE International Conference on Data Mining (ICDM), pp. 580-589, 2024. <a class="paper-link" href="https://doi.ieeecomputersociety.org/10.1109/ICDM59182.2024.00065" target="_blank">[Paper]</a></li>
+				<li>T. Bao, T. Johnson, <b>X. Jia</b>. "Transfer Learning using Inaccurate Physics Rule for Streamflow Prediction." The 33nd International Joint Conference on Artificial Intelligence (IJCAI), pp. 7170-7178. 2024.</li>
+				<li>L. Liu, W. Zhou, K. Guan, B. Peng, S. Xu, J. Tang, Q. Zhu, J. Till, <b>X. Jia</b>, C. Jiang, S. Wang, Z. Qin, H. Kong, R. Grant, S. Mezbahuddin, V. Kumar, Z. Jin. Knowledge-guided machine learning can improve carbon cycle quantification in agroecosystems. Nature Communications, 2024.</li>
+				<li>S. Chen, T. Bao, P. Givi, C. Zheng, <b>X. Jia</b>. Reconstructing Turbulent Flows Using Physics-Aware Spatio-Temporal Dynamics and Test-Time Refinement. ACM Transactions on Intelligent Systems and Technology (TIST), 2024. <a class="paper-link" href="https://doi.org/10.1145/3637491" target="_blank">[Paper]</a></li>
+			</ul>
+			<h4>2022</h4>
+			<ul class="pub-list">
+				<li>S. Chen, J. A Zwart, <b>X. Jia</b>. “Physics-Guided Graph Meta Learning for Predicting Water Temperature and Streamflow in Stream Networks”. The 28th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), pp. 2752-2761. 2022. Applied data science track acceptance rate: 25.9%. <a class="paper-link" href="https://doi.org/10.1145/3534678.3539115" target="_blank">[Paper]</a></li>
+				<li>T. Bao*, S. Chen*, T. T Johnson, P. Givi, S. Sammak, and <b>X. Jia</b>. "Physics Guided Neural Networks for Spatio-temporal Super-resolution of Turbulent Flows." In The 38th Conference on Uncertainty in Artificial Intelligence (UAI), pp. 118-128. 2022. Link <a class="paper-link" href="https://proceedings.mlr.press/v180/bao22a.html" target="_blank">[Paper]</a></li>
+			</ul>
+			<div class="proj-pager">
+				<a href="lab_bench.html">&larr; Benchmarks for Scientific ML and Agentic AI</a>
+				<a href="lab_genai.html">Multimodal Generative AI for Modeling Scientific Systems &rarr;</a>
+			</div>
+			</section>
+		</div>
+	</div>
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="js/main.js"></script>
+  </body>
+</html>

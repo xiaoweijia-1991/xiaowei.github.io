@@ -7,6 +7,9 @@
 	  margin-left: -5em;
 	  margin-right: -5em;
 	}
+	.research-img { background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #f7f9fb; }
+	.blog-entry h3 a { color:#000; } .blog-entry h3 a:hover { color:#2a9d8f; }
+	.more-link { font-weight:600; color:#2a9d8f; }
 	</style>
 	  
     <title>Xiaowei Jia</title>
@@ -44,10 +47,11 @@
 			<nav id="colorlib-main-menu" role="navigation">
 				<ul>
 					<li class="colorlib-active"><a href="index.html">Home</a></li>
+					<li><a href="lab.html">NOVA Lab</a></li>
 					<li><a href="publications.html">Publications</a></li>
 					<li><a href="hire.html">Prospective Students</a></li>
-					<li><a href="CS3750_2020F.html">Teaching</a></li>
-					<li><a href="https://rutgersconnect-my.sharepoint.com/:b:/g/personal/xj159_cs_rutgers_edu/IQA6mfNBoaGTSLajubbBAbnDAXahr1h7LkJHMAKrgoZSorY?e=DF2lT7">CV</a></li>
+					<li><a href="teaching.html">Teaching</a></li>
+					<li><a href="CV_XiaoweiJia_2026.pdf">CV</a></li>
 					<!--<li><a href="fashion.html">Teaching</a></li>-->
 				    <!--<li><a href="about.html">Links</a></li>-->
 					<li><a href="contact.html">Contact</a></li>
@@ -69,7 +73,7 @@
 							<!--<h2 class="subheading">Hello I'm</h2>-->
 							<h1 class="mb-4">Xiaowei Jia</h1>
 							<p class="mb-4" style="color:black">I am an Associate Professor in the Department of Computer Science at Rutgers University, New Brunswick. I obtained my Ph.D. degree at the University of Minnesota, under the supervision of Prof. Vipin Kumar. Prior to that, I got my B.S. and M.S. from the University of Science and Technology of China (USTC) and State University of New York at Buffalo.</p>
-							<p><a href="#research" class="btn-custom" style="color:black">More About Me and My Research <span class="ion-ios-arrow-forward"></span></a></p>
+							<p><a href="lab.html" class="btn-custom" style="color:black">More About Me and Our NOVA Lab <span class="ion-ios-arrow-forward"></span></a></p>
 						</div>
 					</div>
 				</div>
@@ -79,125 +83,74 @@
     		<div class="row justify-content-center mb-5 pb-2">
           <div class="col-md-7 heading-section text-center ftco-animate">
             <h2 class="mb-4">Research </h2>
-            <p class="ex1" style="color:black;">My research is focused on developing data mining and machine learning methods to solve real-world scientific problems with great societal impacts.</p>
+            <p class="ex1" style="color:black;">I lead the <a href="lab.html"><b>NOVA Lab</b></a> (<i>AI for Advancing Science</i>).</p>
+            <p class="ex1" style="color:black;">My research develops machine learning and AI methods that accelerate scientific discovery, with a focus on integrating scientific knowledge with data, multimodal generative AI, and agentic AI for complex environmental, physical, and biomedical systems.</p>
             <p class="ex1" style="color:red;">I am looking for self-motivated Ph.D. students who are interested in data mining and machine learning. Please email me your CV if you are interested. More details can be found <a href="hire.html">here</a>. </p>
           </div>
         </div>
-    		<div class="row">
+    		<div class="row justify-content-center">
+				<!-- RESEARCH-CARDS:BEGIN -->
     			<div class="col-md-4">
     				<div class="blog-entry ftco-animate">
-							<a href="#" class="img img-2" style="background-image: url(images/glm.jpg);"></a>
-							<div class="text text-2 pt-2 mt-3">
-							<!--	<span class="category mb-3 d-block"><a href="#">Technology</a></span>-->
-	              <h3 class="mb-4">Knowledge-Guided Machine Learning</h3>
-	              <p class="mb-4">We aim to build a new generation of ML models by integrating scientific theory into ML models for knowledge discovery in scientific problems. Under extensive collaboration with domain scientists, we hope to use these ML techniques to solve some major challenges faced by human beings. </p>
-	           <!--   <div class="author mb-4 d-flex align-items-center">
-	            		<a href="#" class="img" style="background-image: url(images/person_2.jpg);"></a>
-	            		<div class="ml-3 info">
-	            			<span>Written by</span>
-	            			<h3><a href="#">Dave Lewis</a>, <span>Nov. 28, 2018</span></h3>
-	            		</div>
-	            	</div> -->
-	              <div class="meta-wrap align-items-center">
-	              <!--	<div class="half order-md-last">
-		              	<p class="meta">
-		              		<span><i class="icon-heart"></i>3</span>
-		              		<span><i class="icon-eye"></i>100</span>
-		              		<span><i class="icon-comment"></i>5</span>
-		              	</p>
-	              	</div> -->
-	              	<div class="half">
-		              	<!--<p><a href="#" class="btn py-2">Continue Reading <span class="ion-ios-arrow-forward"></span></a></p>-->
-	              	</div>
-	              </div>
-	            </div>
+						<a href="lab_kgml.html" class="img img-2 research-img" style="background-image: url(images/research/kgml.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_kgml.html">Knowledge-Guided Machine Learning for Earth and Physical Systems</a></h3>
+							<p class="mb-3">We build ML models that integrate scientific knowledge (physical laws, process-based models, and domain theory) with observations, so that predictions are accurate, physically consistent, and generalizable even with limited data, across water, methane, climate, and turbulence.</p>
+						<p><a href="lab_kgml.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
 						</div>
+					</div>
     			</div>
     			<div class="col-md-4">
     				<div class="blog-entry ftco-animate">
-							<a href="#" class="img img-2" style="background-image: url(images/gbc.jpg);"></a>
-							<div class="text text-2 pt-2 mt-3">
-							<!--	<span class="category mb-3 d-block"><a href="#">Travel</a></span> -->
-	              <h3 class="mb-4"><a href="#">Spatial and Temporal Data Mining</a></h3>
-	              <p class="mb-4">How to mine important patterns from the spatio-temporal data to provide accurate and timely information for decision making? We need customized deep learning solutions (e.g., spatio-temporal models and graph models) that are context-aware, interpretable, and generalizable.   </p>
-	              
-	              <div class="meta-wrap align-items-center">
-	              	<div class="half">
-		              	<!--<p><a href="#" class="btn py-2">Continue Reading <span class="ion-ios-arrow-forward"></span></a></p>-->
-	              	</div>
-	              </div>
-	            </div>
+						<a href="lab_genai.html" class="img img-2 research-img" style="background-image: url(images/research/genai.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_genai.html">Multimodal Generative AI for Modeling Scientific Systems</a></h3>
+							<p class="mb-3">We develop generative and foundation models that fuse satellite imagery, gridded data, and time series to emulate, forecast, and simulate scientific systems such as terrestrial and aquatic ecosystems.</p>
+						<p><a href="lab_genai.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
 						</div>
+					</div>
     			</div>
-				
-				
-				<div class="col-md-4">
-    				<div class="blog-entry ftco-animate">
-							<a href="#" class="img img-2" style="background-image: url(images/fair.png);"></a>
-							<div class="text text-2 pt-2 mt-3">
-							<!--	<span class="category mb-3 d-block"><a href="#">Travel</a></span> -->
-	              <h3 class="mb-4"><a href="#">Fairness for Social Good</a></h3>
-	              <p class="mb-4">Develop new models and fairness-preserving learning strategies to reduce location-related model bias, which can facilitate fair distribution of social resources. </p>
-	              
-	              <div class="meta-wrap align-items-center">
-	              	<div class="half">
-		              	<!--<p><a href="#" class="btn py-2">Continue Reading <span class="ion-ios-arrow-forward"></span></a></p>-->
-	              	</div>
-	              </div>
-	            </div>
-						</div>
-    			</div>
-				
-				<div class="col-md-4">
-    				<div class="blog-entry ftco-animate">
-							<a href="#" class="img img-2" style="background-image: url(images/downscale.png);"></a>
-							<div class="text text-2 pt-2 mt-3">
-							<!--	<span class="category mb-3 d-block"><a href="#">Travel</a></span> -->
-	              <h3 class="mb-4"><a href="#">Downscaling for Scientific Data</a></h3>
-	              <p class="mb-4">Build data-driven and knowledge-aware solutions to efficiently generate high-resolution and high-fidelity data over space and time. </p>
-	              
-	              <div class="meta-wrap align-items-center">
-	              	<div class="half">
-		              	<!--<p><a href="#" class="btn py-2">Continue Reading <span class="ion-ios-arrow-forward"></span></a></p>-->
-	              	</div>
-	              </div>
-	            </div>
-						</div>
-    			</div>
-				
-				<div class="col-md-4">
-    				<div class="blog-entry ftco-animate">
-							<a href="#" class="img img-2" style="background-image: url(images/topology.png);"></a>
-							<div class="text text-2 pt-2 mt-3">
-							<!--	<span class="category mb-3 d-block"><a href="#">Travel</a></span> -->
-	              <h3 class="mb-4"><a href="#">Reinforcement Learning for Complex Systems</a></h3>
-	              <p class="mb-4">Use data-driven reinforcement learning methods to inform human decisions in complex systems, e.g., supply chain and resource management.</p>
-	              
-	              <div class="meta-wrap align-items-center">
-	              	<div class="half">
-		              	<!--<p><a href="#" class="btn py-2">Continue Reading <span class="ion-ios-arrow-forward"></span></a></p>-->
-	              	</div>
-	              </div>
-	            </div>
-						</div>
-    			</div>
-				
-				
     			<div class="col-md-4">
     				<div class="blog-entry ftco-animate">
-							<a href="#" class="img img-2" style="background-image: url(images/acl.jpg);"></a>
-							<div class="text text-2 pt-2 mt-3">
-							<!--	<span class="category mb-3 d-block"><a href="#">Fashion</a></span>-->
-	              <h3 class="mb-4"><a href="#">Active Learning in Scientific Systems</a></h3>
-	              <p class="mb-4">Machine learning solutions are needed to intelligently select the right time and locations to deploy sensors.</p>
-	              <div class="meta-wrap align-items-center">
-	              	<div class="half">
-		              	<!--<p><a href="#" class="btn py-2">Continue Reading <span class="ion-ios-arrow-forward"></span></a></p>-->
-	              	</div>
-	              </div>
-	            </div>
+						<a href="lab_agentic.html" class="img img-2 research-img" style="background-image: url(images/research/agentic.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_agentic.html">Agentic Workflows for Scientific Discovery</a></h3>
+							<p class="mb-3">We build LLM-based multi-agent systems that automatically construct, orchestrate, and refine scientific workflows from a researcher's query, with domain scientists in the loop to steer, evaluate, and validate the results.</p>
+						<p><a href="lab_agentic.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
 						</div>
+					</div>
     			</div>
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_drug.html" class="img img-2 research-img" style="background-image: url(images/research/drug.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_drug.html">AI for Drug Discovery with 3D Molecular Modeling</a></h3>
+							<p class="mb-3">We design geometric and multi-scale deep learning models that capture the 3D structure of molecules and proteins to accelerate drug discovery, from molecular representation and property prediction to epitope discovery.</p>
+						<p><a href="lab_drug.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_recon3d.html" class="img img-2 research-img" style="background-image: url(images/research/recon3d.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_recon3d.html">3D Reconstruction for Monitoring Environmental Ecosystems</a></h3>
+							<p class="mb-3">We reconstruct the 3D structure of crops and landscapes from repeated multi-angle UAV surveys, enabling fine-grained, scalable monitoring of how ecosystems grow and change over time.</p>
+						<p><a href="lab_recon3d.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+    			<div class="col-md-4">
+    				<div class="blog-entry ftco-animate">
+						<a href="lab_bench.html" class="img img-2 research-img" style="background-image: url(images/research/benchmark.svg);"></a>
+						<div class="text text-2 pt-2 mt-3">
+							<h3 class="mb-3"><a href="lab_bench.html">Benchmarks for Scientific ML and Agentic AI</a></h3>
+							<p class="mb-3">We curate large-scale, AI-ready datasets and benchmarks to rigorously evaluate scientific ML and agentic AI, spanning turbulence, methane, water isotopes, carbon, agriculture, solar energy, and multi-agent scientific workflows.</p>
+						<p><a href="lab_bench.html" class="more-link">Learn more <span class="ion-ios-arrow-forward"></span></a></p>
+						</div>
+					</div>
+    			</div>
+				<!-- RESEARCH-CARDS:END -->
 				<!--
     			<div class="col-md-4">
     				<div class="blog-entry ftco-animate">
