@@ -17,7 +17,19 @@
     <link rel="stylesheet" href="css/icomoon.css">
     <link rel="stylesheet" href="css/style.css">
     <style>
-  .lab-hero { text-align:center; padding: 4em 1em 2em; }
+  .lab-hero { text-align:center; padding: 0 1em 1em; }
+  .lab-banner { background: url(images/research/lab_hero.svg) center / cover no-repeat, #071a2e url(images/research/lab_sat.jpg) center / cover no-repeat; min-height: 460px;
+      display:flex; align-items:center; justify-content:center; text-align:center; padding: 4.5em 1.5em; }
+  .lab-banner h1 { font-size: 76px; font-weight: 700; letter-spacing: 3px; color:#fff; margin-bottom:.1em; text-shadow: 0 4px 24px rgba(0,0,0,.45); }
+  .lab-banner h1 span { color:#7fdbda; }
+  .lab-banner .lab-tagline { color:#ffd6a5; font-size: 28px; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
+  .lab-banner .lab-affil { color:#fff; border-color: rgba(255,255,255,.55); background: rgba(7,26,46,.35); }
+  .lab-banner .lab-affil .rutgers { color:#ff6b81; }
+  .lab-banner .lab-affil .dot { background:#f4a261; }
+  .lab-banner .lab-tabs { margin-top: .6em; }
+  .lab-banner .lab-tabs a { border-color: rgba(255,255,255,.8); color:#fff; background: rgba(255,255,255,.06); }
+  .lab-banner .lab-tabs a:hover { background:#fff; color:#0d3550; }
+  @media (max-width: 768px) { .lab-banner h1 { font-size: 48px; } .lab-banner .lab-tagline { font-size: 21px; } .lab-banner { min-height: 360px; } }
   .lab-hero h1 { font-size: 56px; font-weight: 700; letter-spacing: 2px; color:#000; margin-bottom: .2em; }
   .lab-hero h1 span { color:#2a9d8f; }
   .lab-tagline { font-style: italic; font-size: 24px; color:#2a9d8f; margin-bottom: 1.2em; }
@@ -37,9 +49,18 @@
   .lab-section-title { text-align:center; font-size: 32px; font-weight:700; color:#000; margin: 2.5em 0 .3em; }
   .lab-section-sub { text-align:center; color:#888; margin-bottom: 2em; }
   .lab-subhead { font-size: 20px; font-weight:600; color:#2a9d8f; margin: 1.2em 0 1em; text-align:center; letter-spacing:1px; text-transform:uppercase; }
+  .group-photo { max-width: 960px; margin: 0 auto 2.5em; text-align:center; }
+  .group-photo img { width:100%; border-radius: 10px; box-shadow: 0 12px 36px rgba(31,59,87,.22); }
+  .group-photo figcaption { margin-top:.8em; color:#777; font-size:14px; font-style: italic; }
+  .sponsors { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap: 2.5em 3.5em; margin: .5em auto 3em; max-width: 1000px; }
+  .sponsor { display:flex; align-items:center; justify-content:center; height: 90px; min-width: 140px; filter: grayscale(25%); opacity:.9; transition: all .2s; }
+  .sponsor:hover { filter:none; opacity:1; transform: translateY(-2px); text-decoration:none; }
+  .sponsor img { max-height: 90px; max-width: 200px; }
+  .sponsor-text { padding:.8em 1.4em; border:2px solid #d6e2ea; border-radius: 10px; color:#1f3b57; font-weight:600; font-size: 15px; }
   .member { text-align:center; margin-bottom: 2.2em; }
   .avatar { width:96px; height:96px; border-radius:50%; margin: 0 auto .8em; display:flex; align-items:center; justify-content:center;
       color:#fff; font-size: 30px; font-weight:600; letter-spacing:1px; box-shadow: 0 6px 18px rgba(31,59,87,.18); }
+  .avatar-img { object-fit: cover; object-position: center 30%; border: 3px solid #fff; }
   .member h5 { font-size: 17px; font-weight:600; color:#000; margin-bottom:.2em; }
   .member .role { font-size: 14px; color:#666; margin:0; }
   .member .bio { font-size: 13.5px; color:#555; line-height:1.55; margin:.6em auto 0; max-width: 250px; text-align:left; }
@@ -98,22 +119,26 @@
 			</div>
 		</aside>
 		<div id="colorlib-main">
-			<section class="ftco-section">
-			<div class="container">
-				<div class="lab-hero">
+			<div class="lab-banner">
+				<div class="lab-banner-inner">
 					<h1>NOVA Lab<span>.</span></h1>
 					<p class="lab-tagline">AI for Advancing Science</p>
 					<div class="lab-affil"><span>Department of Computer Science</span><span class="dot"></span><span class="rutgers">Rutgers University</span><span class="dot"></span><span>New Brunswick</span></div>
+					<div class="lab-tabs">
+						<a href="#projects">Research Projects</a>
+						<a href="#members">Lab Members</a>
+						<a href="#surveys">Surveys &amp; Perspectives</a>
+					</div>
+				</div>
+			</div>
+			<section class="ftco-section" style="padding-top:3em;">
+			<div class="container">
+				<div class="lab-hero">
 					<p class="lab-intro">The NOVA Lab at Rutgers University, led by <a href="index.html">Prof. Xiaowei Jia</a>, develops machine learning and AI methods that accelerate scientific discovery. We integrate scientific knowledge with data, build multimodal generative and agentic AI, and create open benchmarks, working closely with domain scientists on problems in water, climate, ecosystems, physics, and medicine.</p>
 					<div class="lab-vision">
 						<div class="vlabel">Our Vision</div>
 						<p class="vtext">We envision AI not merely as a tool for fitting data, but as a scientific partner: one that is grounded in scientific knowledge, learns from every available modality, reasons and acts through agentic workflows, and ultimately helps scientists generate hypotheses, run virtual experiments, and make discoveries that are accurate, trustworthy, and physically meaningful, while supporting better decision making in water resources, climate adaptation, agriculture, and public health.</p>
 						<p class="vread">To learn more about our vision, see our <a href="#surveys">surveys &amp; perspective papers &darr;</a></p>
-					</div>
-					<div class="lab-tabs">
-						<a href="#projects">Research Projects</a>
-						<a href="#members">Lab Members</a>
-						<a href="#surveys">Surveys &amp; Perspectives</a>
 					</div>
 				</div>
 				<h2 class="lab-section-title" id="projects">Research Projects</h2>
@@ -183,52 +208,56 @@
 
 				<h2 class="lab-section-title" id="members">Lab Members</h2>
 				<p class="lab-section-sub">Current students and alumni of the NOVA Lab</p>
+				<figure class="group-photo ftco-animate">
+					<img src="images/people/group.jpg" alt="The NOVA Lab team" loading="lazy">
+					<figcaption>The NOVA Lab team</figcaption>
+				</figure>
 				<h3 class="lab-subhead">Current Members</h3>
 				<div class="row justify-content-center">
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#2a9d8f;">QC</div>
+						<img class="avatar avatar-img" src="images/people/cheng.jpg" alt="Qi Cheng" loading="lazy">
 						<h5><a href="https://www.linkedin.com/in/qi-cheng-b07a45338/?locale=en" target="_blank">Qi Cheng</a></h5>
 						<p class="role">Ph.D. Student, CS (2023 &ndash;)</p>
 						<a class="plink" href="https://www.linkedin.com/in/qi-cheng-b07a45338/?locale=en" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
 						<p class="bio">Builds LLM-based multi-agent systems that automatically generate and orchestrate scientific workflows, with humans in the loop.</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#e76f51;">RD</div>
+						<img class="avatar avatar-img" src="images/people/dong.jpg" alt="Rongchao Dong" loading="lazy">
 						<h5><a href="https://www.linkedin.com/in/rongchao-dong-694b32310/" target="_blank">Rongchao Dong</a></h5>
 						<p class="role">Ph.D. Student, CS (2024 &ndash;)</p>
 						<a class="plink" href="https://www.linkedin.com/in/rongchao-dong-694b32310/" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
 						<p class="bio">Develops foundation models that enhance the spatial and temporal scales of environmental modeling, such as global methane flux prediction.</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#7b61c4;">YF</div>
+						<img class="avatar avatar-img" src="images/people/fan.jpg" alt="Yingda Fan" loading="lazy">
 						<h5><a href="https://www.linkedin.com/in/yingda-fan-440475188/" target="_blank">Yingda Fan</a></h5>
 						<p class="role">Ph.D. Student, CS (2023 &ndash;)</p>
 						<a class="plink" href="https://www.linkedin.com/in/yingda-fan-440475188/" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
 						<p class="bio">Develops generative AI and graph learning methods to reconstruct and downscale sparse environmental data.</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#4a90d9;">SL</div>
+						<img class="avatar avatar-img" src="images/people/luo.jpg" alt="Shiyuan Luo" loading="lazy">
 						<h5><a href="https://www.linkedin.com/in/shiyuan-luo/" target="_blank">Shiyuan Luo</a></h5>
 						<p class="role">Ph.D. Student, CS (2023 &ndash;)</p>
 						<a class="plink" href="https://www.linkedin.com/in/shiyuan-luo/" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
 						<p class="bio">Develops multimodal and agentic AI methods to model and represent scientific systems, with a focus on generalization to unmonitored regions.</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#f4a261;">CQ</div>
+						<img class="avatar avatar-img" src="images/people/qiu.jpg" alt="Chonghao Qiu" loading="lazy">
 						<h5><a href="https://chonghao-qiu.github.io/" target="_blank">Chonghao Qiu</a></h5>
 						<p class="role">Ph.D. Student, CS (2025 &ndash;)</p>
 						<a class="plink" href="https://chonghao-qiu.github.io/" target="_blank"><i class="ion-ios-globe"></i>Website</a>
 						<p class="bio">Works on 3D reconstruction and monitoring of environmental systems, integrating scientific knowledge into learning.</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#52b788;">YS</div>
+						<img class="avatar avatar-img" src="images/people/sun.jpg" alt="Yiming Sun" loading="lazy">
 						<h5><a href="https://ymsun99.github.io/" target="_blank">Yiming Sun</a></h5>
-						<p class="role">Ph.D. Student, CE (2023 &ndash;)</p>
+						<p class="role">Ph.D. Student, CS (2023 &ndash;)</p>
 						<a class="plink" href="https://ymsun99.github.io/" target="_blank"><i class="ion-ios-globe"></i>Website</a>
 						<p class="bio">Builds AI-ready benchmarks for environmental ecosystems and develops foundation and adaptive approaches for PDE solving.</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#1f3b57;">YW</div>
+						<img class="avatar avatar-img" src="images/people/wan.jpg" alt="Yue Wan" loading="lazy">
 						<h5><a href="https://www.linkedin.com/in/yue-wan-501a02b9/" target="_blank">Yue Wan</a></h5>
 						<p class="role">Ph.D. Student, CS (2022 &ndash;)</p>
 						<a class="plink" href="https://www.linkedin.com/in/yue-wan-501a02b9/" target="_blank"><i class="ion-logo-linkedin"></i>LinkedIn</a>
@@ -238,31 +267,31 @@
 				<h3 class="lab-subhead">Alumni</h3>
 				<div class="row justify-content-center">
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#4a90d9;">SC</div>
+						<img class="avatar avatar-img" src="images/people/chen.jpg" alt="Shengyu Chen" loading="lazy">
 						<h5>Shengyu Chen</h5>
 						<p class="role">Ph.D., 2025</p>
 						<p class="now">Research Scientist, NEC Laboratories America</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#f4a261;">EH</div>
+						<img class="avatar avatar-img" src="images/people/he.jpg" alt="Erhu He" loading="lazy">
 						<h5>Erhu He</h5>
 						<p class="role">Ph.D., 2026</p>
 						<p class="now">Machine Learning Engineer, Samsung Ads</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#52b788;">NK</div>
+						<img class="avatar avatar-img" src="images/people/kalanat.jpg" alt="Nasrin Kalanat" loading="lazy">
 						<h5>Nasrin Kalanat</h5>
 						<p class="role">Ph.D., 2026</p>
 						<p class="now">Applied Scientist, Amazon</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#1f3b57;">YQ</div>
+						<img class="avatar avatar-img" src="images/people/qin.jpg" alt="Yue Qin" loading="lazy">
 						<h5>Yue Qin</h5>
 						<p class="role">Ph.D., 2026</p>
 						<p class="now">Research Postdoc, Lawrence Berkeley National Laboratory</p>
 					</div>
 					<div class="col-6 col-md-3 member ftco-animate">
-						<div class="avatar" style="background:#2a9d8f;">RY</div>
+						<img class="avatar avatar-img" src="images/people/yu.jpg" alt="Runlong Yu" loading="lazy">
 						<h5><a href="https://runlongyu.github.io/" target="_blank">Runlong Yu</a></h5>
 						<p class="role">Postdoc, 2023&ndash;2025</p>
 						<p class="now">Assistant Professor, University of Alabama</p>
@@ -307,6 +336,14 @@
 				<ul>
 					<li>J. Willard*, <b>X. Jia</b>*, S. Xu, M. Steinbach, and V. Kumar. Integrating Scientific Knowledge with Machine Learning for Engineering and Environmental Systems. ACM Computing Surveys (CSUR) (*equal contribution), 2022. <a class="paper-link" href="https://doi.org/10.1145/3514228" target="_blank">[Paper]</a></li>
 				</ul>
+				</div>
+				<h2 class="lab-section-title" id="sponsors">Our Sponsors</h2>
+				<p class="lab-section-sub">We gratefully acknowledge support from</p>
+				<div class="sponsors">
+					<a class="sponsor" href="https://www.nsf.gov/" target="_blank" title="National Science Foundation"><img src="images/sponsors/nsf.png" alt="National Science Foundation"></a>
+					<a class="sponsor" href="https://www.nasa.gov/" target="_blank" title="NASA"><img src="images/sponsors/nasa.png" alt="NASA"></a>
+					<a class="sponsor" href="https://www.usgs.gov/" target="_blank" title="U.S. Geological Survey"><img src="images/sponsors/usgs.png" alt="U.S. Geological Survey"></a>
+					<a class="sponsor" href="https://www.nec-labs.com/" target="_blank" title="NEC Laboratories America"><img src="images/sponsors/nec.png" alt="NEC Laboratories America"></a>
 				</div>
 			</div>
 			</section>

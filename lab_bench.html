@@ -17,7 +17,19 @@
     <link rel="stylesheet" href="css/icomoon.css">
     <link rel="stylesheet" href="css/style.css">
     <style>
-  .lab-hero { text-align:center; padding: 4em 1em 2em; }
+  .lab-hero { text-align:center; padding: 0 1em 1em; }
+  .lab-banner { background: url(images/research/lab_hero.svg) center / cover no-repeat, #071a2e url(images/research/lab_sat.jpg) center / cover no-repeat; min-height: 460px;
+      display:flex; align-items:center; justify-content:center; text-align:center; padding: 4.5em 1.5em; }
+  .lab-banner h1 { font-size: 76px; font-weight: 700; letter-spacing: 3px; color:#fff; margin-bottom:.1em; text-shadow: 0 4px 24px rgba(0,0,0,.45); }
+  .lab-banner h1 span { color:#7fdbda; }
+  .lab-banner .lab-tagline { color:#ffd6a5; font-size: 28px; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
+  .lab-banner .lab-affil { color:#fff; border-color: rgba(255,255,255,.55); background: rgba(7,26,46,.35); }
+  .lab-banner .lab-affil .rutgers { color:#ff6b81; }
+  .lab-banner .lab-affil .dot { background:#f4a261; }
+  .lab-banner .lab-tabs { margin-top: .6em; }
+  .lab-banner .lab-tabs a { border-color: rgba(255,255,255,.8); color:#fff; background: rgba(255,255,255,.06); }
+  .lab-banner .lab-tabs a:hover { background:#fff; color:#0d3550; }
+  @media (max-width: 768px) { .lab-banner h1 { font-size: 48px; } .lab-banner .lab-tagline { font-size: 21px; } .lab-banner { min-height: 360px; } }
   .lab-hero h1 { font-size: 56px; font-weight: 700; letter-spacing: 2px; color:#000; margin-bottom: .2em; }
   .lab-hero h1 span { color:#2a9d8f; }
   .lab-tagline { font-style: italic; font-size: 24px; color:#2a9d8f; margin-bottom: 1.2em; }
@@ -37,9 +49,18 @@
   .lab-section-title { text-align:center; font-size: 32px; font-weight:700; color:#000; margin: 2.5em 0 .3em; }
   .lab-section-sub { text-align:center; color:#888; margin-bottom: 2em; }
   .lab-subhead { font-size: 20px; font-weight:600; color:#2a9d8f; margin: 1.2em 0 1em; text-align:center; letter-spacing:1px; text-transform:uppercase; }
+  .group-photo { max-width: 960px; margin: 0 auto 2.5em; text-align:center; }
+  .group-photo img { width:100%; border-radius: 10px; box-shadow: 0 12px 36px rgba(31,59,87,.22); }
+  .group-photo figcaption { margin-top:.8em; color:#777; font-size:14px; font-style: italic; }
+  .sponsors { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap: 2.5em 3.5em; margin: .5em auto 3em; max-width: 1000px; }
+  .sponsor { display:flex; align-items:center; justify-content:center; height: 90px; min-width: 140px; filter: grayscale(25%); opacity:.9; transition: all .2s; }
+  .sponsor:hover { filter:none; opacity:1; transform: translateY(-2px); text-decoration:none; }
+  .sponsor img { max-height: 90px; max-width: 200px; }
+  .sponsor-text { padding:.8em 1.4em; border:2px solid #d6e2ea; border-radius: 10px; color:#1f3b57; font-weight:600; font-size: 15px; }
   .member { text-align:center; margin-bottom: 2.2em; }
   .avatar { width:96px; height:96px; border-radius:50%; margin: 0 auto .8em; display:flex; align-items:center; justify-content:center;
       color:#fff; font-size: 30px; font-weight:600; letter-spacing:1px; box-shadow: 0 6px 18px rgba(31,59,87,.18); }
+  .avatar-img { object-fit: cover; object-position: center 30%; border: 3px solid #fff; }
   .member h5 { font-size: 17px; font-weight:600; color:#000; margin-bottom:.2em; }
   .member .role { font-size: 14px; color:#666; margin:0; }
   .member .bio { font-size: 13.5px; color:#555; line-height:1.55; margin:.6em auto 0; max-width: 250px; text-align:left; }
